@@ -1,0 +1,208 @@
+/* Registration Page Styling */
+/* Reg---Body Styling */
+*{
+    color: rgba(0, 0, 0, 0.76);
+}
+#reg-body{
+padding: 130px;
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: rgb(243, 239, 239);
+
+}
+
+/* Reg---Whole Container Styling */
+#con-1{
+    color: rgba(5, 2, 192, 0.411);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+   background: linear-gradient(pink,rgb(255, 192, 241),rgb(218, 110, 110));
+  width: 200px;
+    height: 250px;
+    padding: 55px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    border-radius: 16px;
+box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;}
+
+/* Reg -- E-mail and Password Input Styling */
+.inp-1{
+    size: 20px;
+width: 220px;
+}
+/* Reg---Button */
+.reg-1-btn{
+ width: 190px;
+ height: 26px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+font-size: large;
+background-color: rgb(62, 62, 206);
+border: none;
+border-radius: 16px;
+color: yellow;
+}
+
+/* On Hovering The Button Style */
+.reg-1-btn:hover{
+    color:white
+  
+}
+/* Registration File Styling Finishes Here */
+/* ////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+/* ////////////////////////////////////////////////////////////////////////////////////////// */
+/* Log In File Styling Starts Here */
+/* LogIn Body Styling */
+#log-body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 135px;
+    background-color: rgb(243, 239, 239);
+
+}
+/* Whole Login Container Styling */
+#log-con{
+    color: rgba(5, 2, 192, 0.411);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+   background: linear-gradient(rgb(224, 15, 50),rgb(204, 64, 94),rgb(235, 112, 112));
+  width: 200px;
+    height: 250px;
+    padding: 55px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    border-radius: 16px;
+box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;}
+
+/* Login Email Field Styling */
+.log-field{
+    size: 20px;
+width: 220px;
+}
+
+/* Login Button Styling */
+#log-btn{
+     width: 190px;
+ height: 26px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+font-size: large;
+background-color: rgb(62, 62, 206);
+border: none;
+border-radius: 16px;
+color: yellow;
+}
+
+/* Button Hovering Style */
+#log-btn:hover{
+     color:white
+}
+/* LogIn Page Stylin Finishes Here */
+/* ////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+/* DashBoard Styling Starts Here */
+/*Dashboard Body Styling */
+/* Body Background */
+/* Body center */
+#dashboard-body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: lightgray;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: large;
+}
+
+/* Container */
+#dashboard-con {
+  width: 500px;
+  background-color: white;
+  padding: 30px;
+border-radius: 16px;
+border: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: radial-gradient(yellow,rgb(255, 255, 62));
+}
+
+/* 2 items per line */
+#dashboard-con > label,
+#dashboard-con > button {
+  flex: 0 0 48%;
+}
+
+/* Make inputs full width */
+input,
+textarea {
+  width: 100%;
+}
+  
+/* Result area full width */
+#result-area {
+  flex: 0 0 90%;
+  border: 2px solid black;
+  width: 100px;
+  height: 130px;
+}
+
+/* Buttons Only Styling */
+button:hover{
+color: white;
+background-color: black;
+}
+/* LogOut Button Styling */
+#logout-btn{
+    background-color: rgb(111, 111, 235);
+    border-radius: 10px;
+    border: none;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: large;
+}
+
+/* Adding Task Button Styling */
+#adding-btn{
+    background-color: rgb(17, 218, 17);
+    height: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: large;
+    border-radius: 16px;
+    border: none;
+}
+
+/* Removing Task Button */
+#removing-btn{
+    background-color: rgb(230, 23, 23);
+    height: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: large;
+    border-radius: 16px;
+    border: none;
+}
+
+/* Sizing The Input Fields */
+.sizing{
+    height: 22px;
+    text-align: center;
+}
+
+/* Task Heading Styling */
+#task-heading{
+   text-align: center;
+   margin-left: 185px;
+   margin-top: 30px;
+}
+
+/* ul styling */
+#result-area li{
+list-style: none;
+}

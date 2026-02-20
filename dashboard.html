@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Page</title>
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="App Styling/stylesheet.css" />
+    <!-- CSS Link -->
+  </head>
+  <body id="dashboard-body">
+    <!-- DashBoard Body -->
+    <div id="dashboard-con">
+      <!-- User Email Showing -->
+      <label for="e-mail-show"
+        >User Email:<input
+          type="email"
+          name="e-mail"
+          id="e-mail-show"
+          placeholder="Your Email Displays Here..."
+          class="sizing"
+      /></label>
+      <!-- Logout Button  -->
+      <button id="logout-btn" class="dash-btn">Log Out!</button>
+      <!-- Task Title Area -->
+      <label
+        >Task Title:<input
+          type="text"
+          name="taskTitle"
+          id="task-title"
+          placeholder="Enter Task's Title..."
+          class="sizing"
+      /></label>
+      <!-- Task Description Area -->
+      <label for="task-des"
+        >Task Description:<textarea
+          name="task-description"
+          id="task-des"
+          placeholder="Enter Task's Description..."
+          class="sizing"
+        ></textarea>
+      </label>
+      <!-- Task Adding Button -->
+      <button type="button" id="adding-btn" class="dash-btn">Add Task!</button>
+      <!-- Task Removing Button -->
+      <button type="button" id="removing-btn" class="dash-btn">
+        Remove Task!
+      </button>
+      <h4 id="task-heading">Your Tasks:</h4>
+      <!-- Result Area -->
+      <ul id="result-area"></ul>
+    </div>
+    <!-- JS Link -->
+    <script src="Functionality/db.js"></script>
+    <!-- JS Link -->
+  </body>
+</html>

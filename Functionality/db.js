@@ -61,7 +61,7 @@ parentElement.appendChild(newChildElement);
 removingBtn.addEventListener("click", function (){
 let parentEle = document.getElementById("result-area");
 parentEle.lastElementChild.remove();
-let todosArray = document.getElementById("allToDos") || [];
+let todosArray = JSON.parse(localStorage.getItem("allToDos")) || [];                                 //document.getElementById("allToDos") || []; 
 todosArray.pop();
 localStorage.setItem("allToDos", JSON.stringify(todosArray));
 

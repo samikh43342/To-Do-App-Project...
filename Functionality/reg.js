@@ -1,30 +1,53 @@
+// ==========================================
+// 📌 Registration Logic (Fixed Version)
+// ==========================================
+
 // Get The Registration Button
 let regBtn = document.getElementById("reg-btn");
 
-// Execute The Code By Pressing The Button and Move To Next Page//
-regBtn.addEventListener("click", function clickingFunc(){
-    // User Email//
-let userEmail = document.getElementById("email-1").value;
-// User Password//
-let userPassword = document.getElementById("pass-1").value;
-// One of Them should take place//
-let users = JSON.parse(localStorage.getItem("users")) || [];
-// Storing User Data In Obj//
-let aUser = {
-   regEmail: userEmail,
-    regPassword: userPassword,
-    user_id: users.length + 1,
-}
-// Pushing The Obj in Above Array//
-users.push(aUser);
-localStorage.setItem(("users"), JSON.stringify(users));
-userEmail.value = "";
-userPassword.value = "";
+regBtn.addEventListener("click", function () {
 
-// Move To Login Page From Current Page//
-window.location.href = "login.html";
-// Making Fields Empty//
+    let emailInput = document.getElementById("email-1");
+    let passwordInput = document.getElementById("pass-1");
 
-// 
+    let userEmail = emailInput.value.trim();
+    let userPassword = passwordInput.value.trim();
 
+    if (!userEmail || !userPassword) {
+        alert("Please Fill The Fields!");
+        return;
+    }
+
+    let users = JSON.parse(localStorage.getItem("users")) || [];
+
+    // 🔴 Prevent Duplicate Email
+    let emailExists = users.some(function (user) {
+        return user.regEmail === userEmail;
+    });
+
+    if (emailExists) {
+        alert("This email is already registered. Please use a different email.");
+        return;
+    }
+
+    // Create New User
+    let newUser = {
+        regEmail: userEmail,
+        regPassword: userPassword,
+        user_id: users.length + 1
+    };
+
+    users.push(newUser);
+    localStorage.setItem("users", JSON.stringify(users));
+
+    // ✅ VERY IMPORTANT FIX:
+    // Clear any previous login session
+    localStorage.removeItem("loggedInUser");
+
+    // Clear Fields
+    emailInput.value = "";
+    passwordInput.value = "";
+
+    // Move To Login Page
+    window.location.href = "login.html";
 });

@@ -1,208 +1,378 @@
-/* Registration Page Styling */
-/* Reg---Body Styling */
-*{
-    color: rgba(0, 0, 0, 0.76);
-}
-#reg-body{
-padding: 130px;
-display: flex;
-align-items: center;
-justify-content: center;
-background-color: rgb(243, 239, 239);
+/* ============================= */
+/* ===== Registration Page ===== */
+/* ============================= */
 
-}
+/* Body Styling */
+#reg-body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
-/* Reg---Whole Container Styling */
-#con-1{
-    color: rgba(5, 2, 192, 0.411);
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: large;
-   background: linear-gradient(pink,rgb(255, 192, 241),rgb(218, 110, 110));
-  width: 200px;
-    height: 250px;
-    padding: 55px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 35px;
-    border-radius: 16px;
-box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;}
-
-/* Reg -- E-mail and Password Input Styling */
-.inp-1{
-    size: 20px;
-width: 220px;
-}
-/* Reg---Button */
-.reg-1-btn{
- width: 190px;
- height: 26px;
-font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-font-size: large;
-background-color: rgb(62, 62, 206);
-border: none;
-border-radius: 16px;
-color: yellow;
+  /* New Background */
+  background: linear-gradient(135deg, #667eea, #764ba2);
 }
 
-/* On Hovering The Button Style */
-.reg-1-btn:hover{
-    color:white
-  
+/* Container */
+#con-1 {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 35px 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Heading */
+#con-1 .heading-1 {
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Labels */
+#con-1 label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 500;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Inputs */
+#con-1 input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+/* Focus Effect */
+#con-1 input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 6px rgba(102, 126, 234, 0.4);
+}
+
+/* Button */
+#reg-btn {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background-color: #667eea;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Button Hover */
+#reg-btn:hover {
+  background-color: #4c63d2;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  #con-1 {
+    padding: 25px 20px;
+  }
+
+  #con-1 .heading-1 {
+    font-size: 18px;
+  }
+
+  #reg-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
 }
 /* Registration File Styling Finishes Here */
 /* ////////////////////////////////////////////////////////////////////////////////////////// */
 
 
 /* ////////////////////////////////////////////////////////////////////////////////////////// */
-/* Log In File Styling Starts Here */
-/* LogIn Body Styling */
-#log-body{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 135px;
-    background-color: rgb(243, 239, 239);
+/* ============================= */
+/* ========= Login Page ======== */
+/* ============================= */
 
-}
-/* Whole Login Container Styling */
-#log-con{
-    color: rgba(5, 2, 192, 0.411);
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: large;
-   background: linear-gradient(rgb(224, 15, 50),rgb(204, 64, 94),rgb(235, 112, 112));
-  width: 200px;
-    height: 250px;
-    padding: 55px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 35px;
-    border-radius: 16px;
-box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;}
+#log-body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
-/* Login Email Field Styling */
-.log-field{
-    size: 20px;
-width: 220px;
+  /* Modern background */
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
 }
 
-/* Login Button Styling */
-#log-btn{
-     width: 190px;
- height: 26px;
-font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-font-size: large;
-background-color: rgb(62, 62, 206);
-border: none;
-border-radius: 16px;
-color: yellow;
+/* Container */
+#log-con {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 35px 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-/* Button Hovering Style */
-#log-btn:hover{
-     color:white
+/* Heading */
+#log-heading {
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  color: #333;
+}
+
+/* Labels */
+#log-con label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* Inputs */
+#log-con input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+/* Focus Effect */
+#log-con input:focus {
+  outline: none;
+  border-color: #36d1dc;
+  box-shadow: 0 0 6px rgba(54, 209, 220, 0.4);
+}
+
+/* Login Button */
+#log-btn {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background-color: #36d1dc;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#log-btn:hover {
+  background-color: #2bb3bd;
+  transform: translateY(-2px);
+}
+
+/* Register Link Section */
+.register-link {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.register-link a {
+  color: #5b86e5;
+  font-weight: 600;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  #log-con {
+    padding: 25px 20px;
+  }
+
+  #log-heading {
+    font-size: 18px;
+  }
+
+  #log-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
 }
 /* LogIn Page Stylin Finishes Here */
 /* ////////////////////////////////////////////////////////////////////////////////////////// */
 
 
-/* DashBoard Styling Starts Here */
-/*Dashboard Body Styling */
-/* Body Background */
-/* Body center */
+/* ========== Global Reset ========== */
+* {
+  box-sizing: border-box;
+}
+
+/* ========== Body Styling ========== */
 #dashboard-body {
   margin: 0;
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: lightgray;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  font-size: large;
+  padding: 20px;
 }
 
-/* Container */
+/* ========== Container ========== */
 #dashboard-con {
-  width: 500px;
-  background-color: white;
+  width: 100%;
+  max-width: 650px;
+  background: white;
   padding: 30px;
-border-radius: 16px;
-border: none;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 20px;
-  background: radial-gradient(yellow,rgb(255, 255, 62));
 }
 
-/* 2 items per line */
-#dashboard-con > label,
-#dashboard-con > button {
-  flex: 0 0 48%;
+/* ========== Labels Layout ========== */
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 500;
 }
 
-/* Make inputs full width */
+/* ========== Inputs & Textarea ========== */
 input,
 textarea {
   width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.3s;
 }
-  
-/* Result area full width */
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #4c6ef5;
+  box-shadow: 0 0 5px rgba(76, 110, 245, 0.3);
+}
+
+/* Remove fixed height from sizing */
+.sizing {
+  height: auto;
+  text-align: left;
+}
+
+/* ========== Buttons ========== */
+button {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Logout */
+#logout-btn {
+  background-color: #4c6ef5;
+  color: white;
+}
+
+#logout-btn:hover {
+  background-color: #364fc7;
+}
+
+/* Add Task */
+#adding-btn {
+  background-color: #2f9e44;
+  color: white;
+}
+
+#adding-btn:hover {
+  background-color: #237a34;
+}
+
+/* Remove Task */
+#removing-btn {
+  background-color: #e03131;
+  color: white;
+}
+
+#removing-btn:hover {
+  background-color: #b02525;
+}
+
+/* ========== Task Heading ========== */
+#task-heading {
+  text-align: center;
+  margin: 10px 0;
+}
+
+/* ========== Result Area ========== */
 #result-area {
-  flex: 0 0 90%;
-  border: 2px solid black;
-  width: 100px;
-  height: 130px;
+  width: 100%;
+  min-height: 80px;
+  padding: 15px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  border: 1px solid #dee2e6;
+  overflow-y: auto;
 }
 
-/* Buttons Only Styling */
-button:hover{
-color: white;
-background-color: black;
-}
-/* LogOut Button Styling */
-#logout-btn{
-    background-color: rgb(111, 111, 235);
-    border-radius: 10px;
-    border: none;
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    font-size: large;
+/* Tasks */
+#result-area li {
+  list-style: none;
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+  font-size: 14px;
 }
 
-/* Adding Task Button Styling */
-#adding-btn{
-    background-color: rgb(17, 218, 17);
-    height: 50px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    font-size: large;
-    border-radius: 16px;
-    border: none;
+/* ========== Responsive Design ========== */
+
+/* Tablets */
+@media (max-width: 768px) {
+  #dashboard-con {
+    padding: 20px;
+  }
 }
 
-/* Removing Task Button */
-#removing-btn{
-    background-color: rgb(230, 23, 23);
-    height: 50px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    font-size: large;
-    border-radius: 16px;
-    border: none;
-}
+/* Mobile */
+@media (max-width: 480px) {
+  #dashboard-con {
+    padding: 15px;
+  }
 
-/* Sizing The Input Fields */
-.sizing{
-    height: 22px;
-    text-align: center;
-}
-
-/* Task Heading Styling */
-#task-heading{
-   text-align: center;
-   margin-left: 185px;
-   margin-top: 30px;
-}
-
-/* ul styling */
-#result-area li{
-list-style: none;
+  button {
+    font-size: 14px;
+    padding: 10px;
+  }
 }
